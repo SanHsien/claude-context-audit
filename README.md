@@ -53,3 +53,7 @@ python tools/verify_session_token_sentinel.py simulate --tokens 100000,150000,16
 ## 授權
 
 MIT，見 [`LICENSE`](LICENSE)。後續工作見 [`ROADMAP.md`](ROADMAP.md)；開發規則見 [`AGENTS.md`](AGENTS.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
