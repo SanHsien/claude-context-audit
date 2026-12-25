@@ -41,7 +41,7 @@ tests/       unittest；每支工具一份，加上 test_cli_help_encoding.py
 docs/        工具的規範文件（判定依據、取捨、已知極限）
 templates/   可複製到別的專案的範本
 notes/       從 ai-inbox 移入的來源筆記（保留原文，不當作現行規範）
-.github/workflows/ci.yml   windows-latest + ubuntu-latest × Python 3.11／3.14，unittest
+.github/workflows/ci.yml   windows-latest × Python 3.11／3.14，unittest
 ROADMAP.md   後續工作
 ```
 
